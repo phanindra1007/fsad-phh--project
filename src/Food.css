@@ -1,0 +1,76 @@
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.left, .right {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 8px 14px;
+  margin: 6px 4px;
+  border: none;
+  border-radius: 6px;
+  background: #1976d2;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #125ea9;
+}
+
+.delete-btn {
+  background: #e53935;
+}
+
+.food-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f2f2f2;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.bill {
+  font-family: monospace;
+}
+
+.bill table {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.center {
+  text-align: center;
+}
+
+.total {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: right;
+}
+
+.place-btn {
+  width: 100%;
+  margin-top: 15px;
+  font-size: 16px;
+}
